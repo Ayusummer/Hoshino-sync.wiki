@@ -13,6 +13,7 @@
   - [反并发](模块功能说明#anti_concurrency)
   - [B站爬虫](模块功能说明#bilisearchspider)
   - [Bot管理(广播,入退群提醒,服务菜单,功能开关Web)](模块功能说明#botmanage)
+  - [图像生成](模块功能说明#headimg_generator)
   - [pcr赛跑小游戏](模块功能说明#pcr_run)
   - [pcrjjc](模块功能说明#pcrjjc)
     - [功能简述[`直接摘自原作者的说明`]](模块功能说明#功能简述直接摘自原作者的说明-3)
